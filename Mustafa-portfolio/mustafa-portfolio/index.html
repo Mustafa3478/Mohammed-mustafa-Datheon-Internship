@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Mustafa | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="burgundy.css">
+  <script src="profile.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span data-name>Mohammed Mustafa</span><span class="brand-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <button id="theme" class="theme" type="button" aria-label="Toggle color theme">◐</button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DEVELOPER PORTFOLIO</p>
+        <h1><span data-name>Mohammed Mustafa</span><span class="accent">.</span></h1>
+        <p class="hero-title">Software development enthusiast</p>
+        <p class="intro" id="intro">I build practical applications with Python and web technologies. Explore my internship projects and the tools I’ve learned along the way.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects <span>↗</span></a><a class="button secondary" href="resume.html">View résumé</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>developer.py</span></div>
+          <div class="code-lines"><div><b>01</b><em>class</em> Developer:</div><div><b>02</b>　name = <strong>"Mohammed Mustafa"</strong></div><div><b>03</b>　focus = <strong>"Software"</strong></div><div><b>04</b>　<span class="code-comment"># Always learning</span></div></div>
+        </div>
+        <span class="art-chip">&lt;/&gt;</span>
+      </div>
+    </section>
+    <section id="about" class="section tinted">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow">01 / ABOUT</p><h2>About me</h2></div>
+        <div><p id="about-text">I’m a developing software developer with internship experience in building Python applications, working with APIs and creating desktop interfaces. I’m currently expanding my web development skills through practical projects.</p>
+          <h3>Education</h3><p id="education"></p>
+          <h3>Tools &amp; skills</h3><div class="tags" id="skills"></div></div>
+      </div>
+    </section>
+    <section id="projects" class="section wrap">
+      <p class="eyebrow">02 / SELECTED WORK</p><h2>Project showcase</h2>
+      <p class="section-lead">A collection of applications built during my learning and internship journey.</p>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+    <section id="experience" class="section tinted">
+      <div class="wrap"><p class="eyebrow">03 / EXPERIENCE</p><h2>Internship experience</h2>
+        <div class="experience-card"><span class="experience-icon">⌘</span><div><h3>Cognifyz Technologies</h3><p>Internship · Worked with restaurant cuisine data.</p></div></div>
+        <div class="experience-card"><span class="experience-icon">⌘</span><div><h3>Saiket Systems</h3><p>Software Development Internship</p></div></div>
+      </div>
+    </section>
+    <section id="contact" class="section wrap">
+      <p class="eyebrow">04 / CONTACT</p><h2>Get in touch</h2><p class="section-lead">Find my contact links and résumé below.</p>
+      <div class="actions" id="contact-links"><a class="button secondary" href="resume.html">View résumé ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> <span data-name>Mohammed Mustafa</span> · Developer Portfolio</div></footer>
+</body>
+</html>

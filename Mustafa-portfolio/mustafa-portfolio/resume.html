@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Résumé | Mohammed Mustafa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="burgundy.css">
+  <style>
+    .resume { max-width: 800px; padding-block: 35px 70px; }
+    .resume-paper { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(22px, 5vw, 48px); margin-top: 20px; }
+    .resume-paper h2 { font-size: 26px; margin-top: 28px; }
+    .resume-paper h1 { font-size: 48px; }
+    .resume-paper p, .resume-paper li { color: var(--muted); }
+    @media print {
+      .resume-actions { display: none; }
+      body { background: white; color: black; }
+      .resume-paper { border: 0; padding: 0; }
+    }
+  </style>
+  <script src="profile.js" defer></script>
+  <script src="resume.js" defer></script>
+</head>
+<body>
+  <main class="wrap resume">
+    <div class="actions resume-actions"><a class="button secondary" href="index.html">← Portfolio</a><button class="button primary" id="print" type="button">Print / Save as PDF</button></div>
+    <article class="resume-paper">
+      <p class="eyebrow">RÉSUMÉ</p><h1 id="resume-name">Mohammed Mustafa</h1>
+      <p>Software development enthusiast</p><p id="resume-contact"></p>
+      <h2>Profile</h2><p id="resume-about"></p>
+      <h2>Skills</h2><div id="resume-skills" class="tags"></div>
+      <h2>Experience</h2><h3>Cognifyz Technologies</h3><p>Internship · Worked with restaurant cuisine data.</p>
+      <h3>Saiket Systems</h3><p>Software Development Internship</p>
+      <h2>Projects</h2><ul id="resume-projects"></ul>
+      <section id="education-section" hidden><h2>Education</h2><p id="resume-education"></p></section>
+    </article>
+  </main>
+</body>
+</html>

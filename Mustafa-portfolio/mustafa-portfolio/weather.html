@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Niño | Mohammed Mustafa</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="weather.css">
+  <link rel="stylesheet" href="burgundy.css">
+  <script src="weather.js" defer></script>
+</head>
+<body class="weather-page">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="weather.html"><span class="brand-mark">E</span>El Niño<span class="brand-dot">.</span></a>
+      <a class="button secondary" href="index.html#projects">← Portfolio</a>
+    </div>
+  </header>
+  <main class="wrap weather-main">
+    <p class="eyebrow">LIVE WEATHER DASHBOARD</p>
+    <h1>El Niño</h1>
+    <p class="section-lead">Explore current conditions and the next five days anywhere in the world.</p>
+    <form id="search-form" class="search-form">
+      <label class="sr-only" for="city">City name</label>
+      <input id="city" name="city" placeholder="Search a city, e.g. Chennai" required minlength="2" maxlength="100" autocomplete="off">
+      <button class="button primary" type="submit">Search</button>
+    </form>
+    <div id="loading" role="status" hidden><span class="spinner"></span> Loading weather…</div>
+    <p id="error" role="alert" hidden></p>
+    <div id="matches" class="matches" hidden></div>
+    <div id="dashboard" hidden>
+      <section class="current-card" aria-label="Current weather">
+        <div><p class="weather-label">CURRENT CONDITIONS</p><h2 id="location"></h2><p id="condition"></p><div class="temperature"><span id="temperature"></span><span class="unit">°C</span></div><p id="updated" class="weather-time"></p></div>
+        <div id="weather-icon" class="big-icon" aria-hidden="true"></div>
+      </section>
+      <section class="metrics" aria-label="Weather metrics">
+        <article><span>Humidity</span><strong id="humidity"></strong></article>
+        <article><span>Wind speed</span><strong id="wind"></strong></article>
+        <article><span>Pressure</span><strong id="pressure"></strong></article>
+      </section>
+      <section class="forecast-section"><p class="eyebrow">DAILY OUTLOOK</p><h2>5-day forecast</h2><div id="forecast" class="forecast-grid"></div></section>
+    </div>
+    <p class="source-note">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</p>
+  </main>
+</body>
+</html>
