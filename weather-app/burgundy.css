@@ -1,0 +1,113 @@
+:root {
+  --bg: #faf5ee;
+  --surface: #fffaf4;
+  --tint: #f1e5df;
+  --ink: #341724;
+  --muted: #70545c;
+  --line: #dfc9c3;
+  --accent: #812b49;
+  --accent-soft: #f2dfe4;
+  --shadow: 0 14px 40px #53213818;
+}
+:root[data-theme="dark"] {
+  --bg: #211019;
+  --surface: #301923;
+  --tint: #28141e;
+  --ink: #f9e9df;
+  --muted: #d5b7ba;
+  --line: #573542;
+  --accent: #f1a9bc;
+  --accent-soft: #502638;
+  --shadow: 0 14px 40px #10070c55;
+}
+body { background-image: radial-gradient(ellipse at 90% 8%, #bd657415, transparent 36%); }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { letter-spacing: -.045em; font-family: Georgia, "Times New Roman", serif; font-size: 23px; }
+.brand-mark { background: #70243f; color: #f8dfc9; border: 1px solid #a56576; border-radius: 50%; font: 21px Georgia, serif; }
+.status-dot { background: #9b3b58; box-shadow: 0 0 0 4px #a54b641c; margin-right: 9px; }
+.eyebrow { letter-spacing: .19em; font-size: 11px; }
+.hero { padding-block: clamp(48px, 7vw, 94px); }
+.hero-copy h1, h2, .resume-paper h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+}
+.hero-copy h1 { max-width: 560px; font-size: clamp(49px, 7.2vw, 91px); line-height: .99; letter-spacing: -.065em; }
+.hero-title { font-weight: 600; color: var(--accent); margin-top: 18px; }
+.hero-art {
+  display: block; min-height: 0; padding: 7px; background: #a96f73;
+  border: 1px solid #925366; border-radius: 120px 120px 20px 20px;
+  box-shadow: 0 20px 44px #5421382b;
+}
+.hero-art svg { display: block; width: 100%; height: auto; border-radius: 113px 113px 14px 14px; }
+.primary { background: #782641; color: #fff7ed; border-color: #782641; }
+.primary:hover { background: #5c1932; }
+.secondary, .theme { background: var(--surface); border-color: var(--line); }
+.button { border-radius: 9px; }
+.tag { border-radius: 20px; }
+.project-card, .experience-card { border-radius: 15px; box-shadow: 0 4px 16px #54213809; }
+.project-card { border-top: 3px solid #8c3452; transition: transform .2s, box-shadow .2s; }
+.project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.project-icon, .experience-icon { border-radius: 50%; }
+.tinted { background: var(--tint); }
+.current-card { background: linear-gradient(120deg, #390f24, #722441 65%, #a34f65); }
+.search-form input:focus-visible, button:focus-visible, a:focus-visible { outline-color: #b45c78; }
+@media (min-width: 720px) {
+  .hero { grid-template-columns: 1.12fr .88fr; gap: clamp(36px, 6vw, 85px); }
+  .hero-art { max-width: 465px; width: 100%; justify-self: end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-card { transition: none; }
+  .project-card:hover { transform: none; }
+}
+
+/* Wine background and the original developer code illustration. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #49152c;
+  --surface: #592139;
+  --tint: #401127;
+  --ink: #fff0e6;
+  --muted: #e3c1c9;
+  --line: #784258;
+  --accent: #ffc1cf;
+  --accent-soft: #702c48;
+}
+:root[data-theme="dark"] body {
+  background-color: var(--bg);
+  background-image: radial-gradient(ellipse at 88% 12%, #873c5870, transparent 44%);
+}
+:root[data-theme="dark"] .primary {
+  background: #f1bdc7;
+  color: #421329;
+  border-color: #f1bdc7;
+}
+:root[data-theme="dark"] .primary:hover { background: #ffd2d9; }
+:root[data-theme="dark"] .brand-mark { background: #782c49; }
+.hero-art {
+  display: grid;
+  place-items: center;
+  min-height: 285px;
+  padding: 22px;
+  border: 1px solid #a76076;
+  border-radius: 25px;
+  background-color: #692940;
+  background-image: linear-gradient(#c8859828 1px, transparent 1px),
+    linear-gradient(90deg, #c8859828 1px, transparent 1px);
+  background-size: 25px 25px;
+  box-shadow: 0 20px 44px #26081835;
+}
+.art-orbit { border-color: #d18da776; }
+.code-window {
+  background: #301323;
+  border-color: #9c5670;
+  box-shadow: 0 18px 30px #230b1b65;
+}
+.window-bar { background: #482034; }
+.window-bar span { color: #e2bac9; }
+.code-lines { color: #f4e1e5; }
+.code-lines b { color: #b58094; }
+.code-lines em { color: #f5a7cb; }
+.code-lines strong { color: #f2c59f; }
+.code-comment { color: #c496aa; }
+.art-chip { background: #a84969; color: #fff0e6; }
+@media (min-width: 720px) { .hero-art { min-height: 340px; } }

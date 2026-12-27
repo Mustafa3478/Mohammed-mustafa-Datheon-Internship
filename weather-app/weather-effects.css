@@ -1,0 +1,40 @@
+/* Decorative weather layers stay behind all dashboard controls. */
+.weather-effects {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.weather-page .weather-main { position: relative; z-index: 1; }
+.weather-page .site-header { z-index: 5; }
+.weather-page[data-weather-effect="heat"] .weather-effects,
+.weather-page[data-weather-effect="snow"] .weather-effects { opacity: 1; }
+.weather-effects canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.flame-glow, .flame-art { display: none; position: absolute; bottom: 0; left: 0; width: 100%; }
+.weather-page[data-weather-effect="heat"] .flame-glow,
+.weather-page[data-weather-effect="heat"] .flame-art { display: block; }
+.flame-glow {
+  height: 48%;
+  background: radial-gradient(ellipse at 50% 110%, #ff8a2e99, #d4391e44 48%, transparent 76%);
+}
+.flame-art {
+  height: clamp(150px, 30vh, 340px);
+  opacity: .65;
+  transform-origin: bottom center;
+  animation: flame-flicker 2.4s ease-in-out infinite alternate;
+}
+@keyframes flame-flicker {
+  0% { transform: scaleY(.94) skewX(-1deg); opacity: .58; }
+  45% { transform: scaleY(1.02) skewX(1deg); opacity: .72; }
+  100% { transform: scaleY(.98) skewX(-.5deg); opacity: .64; }
+}
+.weather-page[data-weather-effect="snow"] .weather-effects {
+  background: linear-gradient(180deg, #95bbec25, transparent 70%, #b6d9ff20);
+}
+@media (prefers-reduced-motion: reduce) {
+  .weather-effects { transition: none; }
+  .flame-art { animation: none; }
+}
